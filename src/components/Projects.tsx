@@ -1,3 +1,4 @@
+
 import { motion } from 'framer-motion';
 import {
   Code2,
@@ -17,21 +18,22 @@ import { Reveal } from '@/components/ui/Reveal';
 
 const projects = [
   {
-  icon: Code2,
-  title: 'AI JOB PORTAL',
-  stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
-  description:
-    'An AI-powered job portal that connects job seekers, employers, and administrators through a role-based recruitment platform for posting jobs, applying for opportunities, managing applications, and streamlining the hiring process.',
-  github: 'https://github.com/khathijarafida/jobportal',
-  available: true,
-},
+    icon: Code2,
+    title: 'AI JOB PORTAL',
+    stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    description:
+      'An AI-powered job portal that connects job seekers, employers, and administrators through a role-based recruitment platform for posting jobs, applying for opportunities, managing applications, and streamlining the hiring process.',
+    github: 'https://github.com/khathijarafida/jobportal',
+    available: true,
+  },
   {
     icon: Sparkles,
-    title: 'Project Two',
-    stack: ['HTML', 'CSS', 'JavaScript'],
+    title: 'FOOD LABEL ANALYZER',
+    stack: ['React', 'TypeScript', 'JavaScript'],
     description:
-      'An upcoming project currently under development. More details will be added soon.',
-    available: false,
+      'A smart food label analyzer that scans food products, evaluates nutritional information, and provides a health score with clear nutrition insights and healthier food recommendations.',
+    github: 'https://github.com/khathijarafida/food_label_analyzer',
+    available: true,
   },
   {
     icon: Code2,

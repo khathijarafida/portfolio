@@ -43,22 +43,42 @@ export const aboutCards = [
   },
 ];
 
-export const experience = {
-  company: 'Zephyr Technologies and Solutions Private Limited',
-  role: 'Full Stack Developer Intern – Zephyr',
-  period: 'July 2026 – Present',
-  responsibilities: [
-    'Assisting in the design, development, and maintenance of full-stack web applications.',
-    'Working on both front-end and back-end components.',
-    'Writing clean, efficient, and maintainable code.',
-    'Collaborating with senior developers to implement new features.',
-    'Troubleshooting bugs.',
-    'Improving application performance.',
-    'Learning modern web technologies.',
-    'Contributing to Agile development projects.',
-  ],
-};
-
+export const experience = [
+  {
+    company: 'Infotech Solutions',
+    role: 'Java Developer',
+    period: 'November 2026 – Present',
+    responsibilities: [
+      'Working as a Java Developer on the ShadowBase detection project.',
+      'Developing and maintaining Java-based features and resolving bugs.',
+      'Collaborating with developers to complete project tasks.',
+      'Improving application functionality through debugging and problem-solving.',
+    ],
+  },
+  {
+    company: 'Oasis Infobyte',
+    role: 'Web Developer',
+    period: 'August 2026 – September 2026',
+    responsibilities: [
+      'Developed responsive web pages using HTML, CSS, and JavaScript.',
+      'Implemented new website features to improve functionality and user experience.',
+      'Identified and resolved bugs during web development.',
+      'Collaborated with developers to successfully complete web development tasks.',
+    ],
+  },
+  {
+    company: 'Zephyr Technologies and Solutions Private Limited',
+    role: 'Full Stack Developer Intern',
+    period: 'June 2026 – July 2026',
+    responsibilities: [
+      'Contributed to full-stack web application development across frontend and backend components.',
+      'Wrote clean, efficient, and maintainable code.',
+      'Worked with senior developers to implement new application features.',
+      'Identified and resolved bugs to improve application performance and reliability.',
+      'Gained practical experience in collaborative software development.',
+    ],
+  },
+];
 export const skillGroups: { category: string; items: { name: string; icon: IconType }[] }[] = [
   {
     category: 'Programming',

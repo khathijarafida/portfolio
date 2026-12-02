@@ -1,48 +1,80 @@
-import type { ComponentType, SVGProps } from 'react';
-import { Briefcase, Code2, GraduationCap, Trophy, Award, Languages } from 'lucide-react';
+import {
+  Github,
+  Linkedin,
+  Mail,
+  Code2,
+  Lightbulb,
+  Rocket,
+  Code,
+  Database,
+  Palette,
+  Terminal,
+  Globe,
+  Layers,
+  GraduationCap,
+  Award,
+  Trophy,
+  Languages as LanguagesIcon,
+  Sparkles,
+} from 'lucide-react';
 
-import { Html5, Css3, GitHub, LinkedIn, Mail } from '@/components/icons';
-
-type IconType = ComponentType<SVGProps<SVGSVGElement>>;
-
+// PROFILE
 export const profile = {
   name: 'Khathija Rafida',
-  role: 'Computer Science Engineering Student & Full Stack Developer',
-  tagline: "Hi, I'm",
+  tagline: 'Full Stack Web Developer',
   intro:
-    "I'm a Computer Science and Engineering student passionate about building modern web applications, solving problems, and continuously developing my technical skills.",
-  phone: '+91 9113658372',
+    'I am a Computer Science Engineering student and Full Stack Web Developer passionate about building responsive, user-friendly web applications. I enjoy solving real-world problems and developing practical solutions using modern technologies.',
   email: 'khathijarafida00@gmail.com',
+  phone: '',
   linkedin: 'https://www.linkedin.com/in/khathija-rafida-8bb763332',
-  github: '',
+  resume: '/resume.pdf',
 };
 
+// SOCIAL LINKS
 export const socials = [
-  { label: 'LinkedIn', href: profile.linkedin, icon: LinkedIn },
-  { label: 'Email', href: `mailto:${profile.email}`, icon: Mail },
+  {
+    label: 'GitHub',
+    href: 'https://github.com/khathijarafida',
+    icon: Github,
+  },
+  {
+    label: 'LinkedIn',
+    href: 'https://www.linkedin.com/in/khathija-rafida-8bb763332',
+    icon: Linkedin,
+  },
+  {
+    label: 'Email',
+    href: 'mailto:khathijarafida00@gmail.com',
+    icon: Mail,
+  },
 ];
 
+// ABOUT SECTION
 export const aboutCards = [
   {
     num: '01',
-    title: 'Computer Science',
-    description: 'Programming, databases & software development',
     icon: Code2,
+    title: 'Full Stack Development',
+    description:
+      'Building responsive and interactive web applications using React, JavaScript, TypeScript, Node.js, Express.js, and modern web technologies.',
   },
   {
     num: '02',
-    title: 'Full Stack',
-    description: 'Frontend & backend web development',
-    icon: Briefcase,
+    icon: Lightbulb,
+    title: 'Problem Solving',
+    description:
+      'Passionate about solving real-world problems through creative thinking, debugging, and developing practical software solutions.',
   },
   {
     num: '03',
+    icon: Rocket,
     title: 'Continuous Learning',
-    description: 'Improving technical and problem-solving skills',
-    icon: GraduationCap,
+    description:
+      'Exploring new technologies, gaining practical industry experience, and continuously improving my development skills.',
   },
 ];
 
+// PROFESSIONAL EXPERIENCE
 export const experience = [
   {
     company: 'Infotech Solutions',
@@ -52,7 +84,6 @@ export const experience = [
       'Working as a Java Developer on the ShadowBase detection project.',
       'Developing and maintaining Java-based features and resolving bugs.',
       'Collaborating with developers to complete project tasks.',
-      'Improving application functionality through debugging and problem-solving.',
     ],
   },
   {
@@ -61,9 +92,8 @@ export const experience = [
     period: 'August 2026 – September 2026',
     responsibilities: [
       'Developed responsive web pages using HTML, CSS, and JavaScript.',
-      'Implemented new website features to improve functionality and user experience.',
-      'Identified and resolved bugs during web development.',
-      'Collaborated with developers to successfully complete web development tasks.',
+      'Implemented new website features and resolved bugs.',
+      'Collaborated with developers to complete web development tasks.',
     ],
   },
   {
@@ -71,74 +101,115 @@ export const experience = [
     role: 'Full Stack Developer Intern',
     period: 'June 2026 – July 2026',
     responsibilities: [
-      'Contributed to full-stack web application development across frontend and backend components.',
+      'Contributed to full-stack web application development across frontend and backend.',
       'Wrote clean, efficient, and maintainable code.',
-      'Worked with senior developers to implement new application features.',
-      'Identified and resolved bugs to improve application performance and reliability.',
-      'Gained practical experience in collaborative software development.',
+      'Worked with senior developers to implement features and resolve bugs.',
     ],
-  },
-];
-export const skillGroups: { category: string; items: { name: string; icon: IconType }[] }[] = [
-  {
-    category: 'Programming',
-    items: [{ name: 'Java Programming', icon: Code2 }],
-  },
-  {
-    category: 'Web',
-    items: [
-      { name: 'HTML', icon: Html5 },
-      { name: 'CSS', icon: Css3 },
-      { name: 'JavaScript', icon: Code2 },
-      { name: 'Full Stack Web Development', icon: Briefcase },
-    ],
-  },
-  {
-    category: 'Database',
-    items: [{ name: 'SQL', icon: Code2 }],
-  },
-  {
-    category: 'Tools',
-    items: [
-      { name: 'Git', icon: GitHub },
-      { name: 'GitHub', icon: GitHub },
-    ],
-  },
-  {
-    category: 'Other',
-    items: [{ name: 'Problem Solving', icon: Trophy }],
   },
 ];
 
+// EDUCATION
 export const education = {
   degree: 'Bachelor of Engineering',
   field: 'Computer Science and Engineering',
-  period: 'September 2023 – Present',
+  period: '2023 – 2027',
   details: [
-    'Building a strong foundation in programming, databases, and software development.',
-    'Developing technical and problem-solving skills through academic projects and practical learning.',
+    'Pursuing Computer Science and Engineering.',
+    'Developing technical knowledge in programming, databases, and full-stack development.',
+    'Working on practical academic and software development projects.',
   ],
 };
 
-export const certifications = [
+// TECHNICAL SKILLS
+export const skillGroups = [
   {
-    title: 'Infosys Springboard Certification',
-    detail: 'HTML, CSS & JavaScript',
-    icon: Award,
+    category: 'Programming Languages',
+    items: [
+      { name: 'Java', icon: Code },
+      { name: 'JavaScript', icon: Code },
+      { name: 'TypeScript', icon: Code },
+      { name: 'Python', icon: Code },
+      { name: 'PHP', icon: Code },
+    ],
+  },
+  {
+    category: 'Frontend Development',
+    items: [
+      { name: 'HTML5', icon: Globe },
+      { name: 'CSS3', icon: Palette },
+      { name: 'React.js', icon: Code2 },
+      { name: 'Tailwind CSS', icon: Palette },
+      { name: 'Responsive Design', icon: Layers },
+    ],
+  },
+  {
+    category: 'Backend Development',
+    items: [
+      { name: 'Node.js', icon: Terminal },
+      { name: 'Express.js', icon: Terminal },
+      { name: 'REST APIs', icon: Code },
+    ],
+  },
+  {
+    category: 'Database Management',
+    items: [
+      { name: 'MySQL', icon: Database },
+      { name: 'PostgreSQL', icon: Database },
+      { name: 'Supabase', icon: Database },
+    ],
+  },
+  {
+    category: 'Tools & Platforms',
+    items: [
+      { name: 'Git', icon: Github },
+      { name: 'GitHub', icon: Github },
+      { name: 'VS Code', icon: Code },
+      { name: 'Figma', icon: Palette },
+    ],
   },
 ];
 
-export const achievements = [
+// PROJECTS
+export const projects = [
   {
-    title: 'Sankalp – Technical Event',
+    icon: Code2,
+    title: 'AI JOB PORTAL',
+    stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
     description:
-      'Participated in Sankalp, a technical event conducted at college, demonstrating teamwork, technical knowledge, and problem-solving skills.',
-    icon: Trophy,
+      'An AI-powered job portal that connects job seekers, employers, and administrators through a role-based recruitment platform for posting jobs, applying for opportunities, managing applications, and streamlining the hiring process.',
+    github: 'https://github.com/khathijarafida/jobportal',
+    available: true,
+  },
+  {
+    icon: Sparkles,
+    title: 'FOOD LABEL ANALYZER',
+    stack: ['React', 'TypeScript', 'JavaScript', 'Supabase'],
+    description:
+      'A smart food label analyzer that scans food products, evaluates nutritional information, and provides a health score with clear nutrition insights and healthier food recommendations.',
+    github: 'https://github.com/khathijarafida/food_label_analyzer',
+    available: true,
+  },
+  {
+    icon: Code2,
+    title: 'Project Three',
+    stack: ['Full Stack', 'SQL'],
+    description:
+      'An upcoming full-stack application currently under development.',
+    available: false,
   },
 ];
 
+// CERTIFICATIONS
+export const certifications = [
+  // Add your actual certifications here.
+];
+
+// ACHIEVEMENTS
+export const achievements = [
+  // Add your actual achievements here.
+];
+
+// LANGUAGES
 export const languages = [
-  { name: 'English', icon: Languages },
-  { name: 'Kannada', icon: Languages },
-  { name: 'Hindi', icon: Languages },
+  // Add the languages you speak here.
 ];
